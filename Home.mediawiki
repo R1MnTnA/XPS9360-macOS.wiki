@@ -473,12 +473,6 @@ TD.pt { font: bold 140% verdana, tahoma, ms sans serif, arial; color: #000080; v
 <TR><TD><TD>I/O Port:<TD>0930
 <TR><TD><TD>I/O Port:<TD>0934
 </TABLE><BR><BR>
-<TABLE WIDTH="100%"><TD CLASS=dt>SMBIOS DMI<TR><TD></TABLE>
-<HR><TABLE WIDTH="100%">
-<TR><TD WIDTH="16"><TD WIDTH="40%">&nbsp;<TD>
-<TR><TD>&nbsp;<TD><TD>
-<TR><TD>&nbsp;<TD><TD>
-</TABLE><BR><BR>
 <TABLE WIDTH="100%"><TD CLASS=dt>BIOS<TR><TD></TABLE>
 <HR><TABLE WIDTH="100%">
 <TR><TD WIDTH="16"><TD WIDTH="40%">&nbsp;<TD>
