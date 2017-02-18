@@ -199,16 +199,7 @@ TD.pt { font: bold 140% verdana, tahoma, ms sans serif, arial; color: #000080; v
 <TR><TD><TD>BIOS Date:<TD>01/18/2017
 <TR><TD><TD>BIOS Version:<TD>1.3.2
 <TR><TD><TD>UEFI BIOS:<TD>Capable
-<TR><TD>&nbsp;<TD><TD>
-<TR><TD><TD>Super-IO/LPC Chip:<TD>Unknown
 </TABLE><BR><BR>
-<TABLE WIDTH="100%"><TD CLASS=dt>ACPI Devices<TR><TD></TABLE>
-<HR><TABLE WIDTH="100%">
-<TR><TD WIDTH="16"><TD WIDTH="40%">&nbsp;<TD>
-</TABLE><BR><BR>
-<TABLE WIDTH="100%"><TD CLASS=dt>I2C HID Device<TR><TD></TABLE>
-<HR><TABLE WIDTH="100%">
-<TR><TD WIDTH="16"><TD WIDTH="40%">&nbsp;<TD>
 <TR><TD><TD>Device Name:<TD>I2C HID Device
 <TR><TD>&nbsp;<TD><TD>
 <TR><TD CLASS=ds COLSPAN=3><I>[Assigned Resources]</I>
