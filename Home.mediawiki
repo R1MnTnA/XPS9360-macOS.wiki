@@ -30,7 +30,6 @@ TD.pt { font: bold 140% verdana, tahoma, ms sans serif, arial; color: #000080; v
 <HR><TABLE WIDTH="100%">
 <TR><TD WIDTH="16"><TD WIDTH="40%">&nbsp;<TD>
 <TR><TD CLASS=ds COLSPAN=3><I>[Current Computer]</I>
-<TR><TD><TD CLASS=di>Computer Name:<TD CLASS=di>DESKTOP-HHLNQAR
 <TR><TD><TD CLASS=di>Computer Brand Name:<TD CLASS=di>DELL XPS 13 9360
 <TR><TD>&nbsp;<TD><TD>
 <TR><TD CLASS=ds COLSPAN=3><I>[Operating System]</I>
