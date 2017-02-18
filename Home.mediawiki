@@ -26,7 +26,6 @@ TD.pt { font: bold 140% verdana, tahoma, ms sans serif, arial; color: #000080; v
 <TR><TD WIDTH=16>&nbsp;<TD WIDTH=16><TD><TD><TD>
 <TR><TD><B>Creation Time</B><TD><TD>18.02.2017 23:04<TD><TD>
 </TABLE><BR><BR>
-<TABLE WIDTH="100%"><TD CLASS=dt>DESKTOP-HHLNQAR<TR><TD></TABLE>
 <HR><TABLE WIDTH="100%">
 <TR><TD WIDTH="16"><TD WIDTH="40%">&nbsp;<TD>
 <TR><TD CLASS=ds COLSPAN=3><I>[Current Computer]</I>
