@@ -6,7 +6,7 @@ And of course @syscl, @Rehabman, @Pike, and many more that I will add here for a
 
 ## XPS 13 9360 Specs & ID Info:
 * Full ioreg output-
-+-o Root  <class IORegistryEntry, id 0x100000100, retain 15>
+``+-o Root  <class IORegistryEntry, id 0x100000100, retain 15>
   | {
   |   "IOKitBuildVersion" = "Darwin Kernel Version 16.4.0: Thu Dec 22 22:53:21 PST 2016; root:xnu-3$
   |   "OS Build Version" = "16D32"
@@ -6773,7 +6773,7 @@ And of course @syscl, @Rehabman, @Pike, and many more that I will add here for a
             "CFBundleIdentifier" = "com.apple.iokit.IOSCSIArchitectureModelFamily"
             "IOProbeScore" = 0
           }
-          
+``
 
 
 
